@@ -2,6 +2,7 @@ package main
 
 import (
 	"github.com/sirupsen/logrus"
+	"github.com/vcokltfre/fullstack-go-template/src/backend/api"
 	"github.com/vcokltfre/fullstack-go-template/src/backend/env"
 )
 
@@ -20,4 +21,8 @@ func init() {
 	}
 }
 
-func main() {}
+func main() {
+	if err := api.Start(); err != nil {
+		logrus.Fatal(err)
+	}
+}
