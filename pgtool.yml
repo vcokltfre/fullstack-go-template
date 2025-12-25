@@ -1,0 +1,9 @@
+database:
+  port: 5432
+  database: postgres
+  user: postgres
+  password: postgres
+
+migrations:
+  schema_path: ./src/backend/data/schema.sql
+  migrations_path: ./src/backend/data/migrations
